@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS AI",
+  "description": "A futuristic Cyber UI AI assistant with real-time chat, Bangla and English voice input, Text-to-Speech responses, dashboard controls, and customizable settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
